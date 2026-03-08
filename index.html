@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Minha Cantada ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animated"></div>
+    
+    <div class="main-scroll-container">
+        <main class="player-wrapper">
+            <header class="top-bar">
+                <i class="fas fa-chevron-down"></i>
+                <div class="playlist-info">
+                    <span class="playing-from">TOCANDO PARA A MULHER DA MINHA VIDA</span>
+                    <span class="playlist-name">Dia Internacional da Mulher</span>
+                </div>
+                <i class="fas fa-ellipsis-v"></i>
+            </header>
+
+            <div class="album-container">
+                <div class="glow-effect"></div>
+                <img src="foto.jpg" alt="Nosso Momento" class="album-art" id="album-img">
+            </div>
+
+            <div class="track-details">
+                <div class="text">
+                    <h1>Cantada</h1>
+                    <h2>Luan Santana</h2>
+                </div>
+                <button class="btn-heart" id="heart-btn">
+                    <i class="far fa-heart"></i>
+                </button>
+            </div>
+
+            <audio id="audio-player" src="musica.mp3"></audio>
+
+            <div class="progress-section">
+                <div class="progress-bar-bg" id="progress-container">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <div class="time-stamps">
+                    <span id="current-time">0:00</span>
+                    <span id="duration-time">3:20</span>
+                </div>
+            </div>
+
+            <div class="main-controls">
+                <i class="fas fa-random"></i>
+                <i class="fas fa-step-backward"></i>
+                <div class="play-pause-wrapper" id="play-btn">
+                    <i class="fas fa-play" id="play-icon"></i>
+                </div>
+                <i class="fas fa-step-forward"></i>
+                <i class="fas fa-redo"></i>
+            </div>
+
+            <div class="homenagem-trigger" id="open-letter">
+                <i class="fas fa-chevron-up"></i>
+                <p>Clique aqui para sua homenagem</p>
+            </div>
+            
+            <div class="extra-spacing"></div>
+        </main>
+    </div>
+
+    <div class="letter-panel" id="letter-panel">
+        <div class="handle"></div>
+        <div class="letter-content">
+            <span class="tag">ESPECIAL 8 DE MARÇO</span>
+            <h3>Para a dona da melhor "cantada" da minha vida!</h3>
+            <p>
+                Feliz Dia da Mulher, meu amor! <br><br>
+                Hoje eu coloco essa "Cantada" só pra te dizer que você é a mulher mais incrível que eu já conheci. Sua força, seu brilho e seu jeito único me encantam todos os dias. <br><br>
+                Que você nunca esqueça o quanto é gigante e capaz de conquistar tudo o que desejar. Eu tenho um orgulho imenso da mulher que você é.
+            </p>
+            <div class="letter-footer">
+                <p>Com todo o meu amor e admiração, <br> <strong>Você é única! ❤️</strong></p>
+                <button class="close-btn" id="close-letter">Voltar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
